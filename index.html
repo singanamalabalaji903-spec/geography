@@ -1,0 +1,399 @@
+<!DOCTYPE html>
+<html lang="te">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>APPSC Group-II AP Geography Telugu Notes</title>
+<style>
+  :root{
+    --bg:#07111f; --bg2:#0d1b2e; --card:#10233b; --card2:#153150; --text:#eaf4ff; --muted:#a9bfd6;
+    --brand:#00e0ff; --accent:#ffb84d; --green:#48e28a; --red:#ff6b7a; --purple:#a78bfa; --line:rgba(255,255,255,.14);
+    --shadow:0 22px 70px rgba(0,0,0,.35); --radius:22px;
+  }
+  *{box-sizing:border-box; scroll-behavior:smooth}
+  body{margin:0; font-family: "Noto Sans Telugu", "Gautami", "Segoe UI", Arial, sans-serif; background: radial-gradient(circle at top left,#12386b 0,#07111f 36%,#040913 100%); color:var(--text); line-height:1.75;}
+  a{color:var(--brand); text-decoration:none}
+  .light{--bg:#f7fbff; --bg2:#eef6ff; --card:#ffffff; --card2:#f1f7ff; --text:#102033; --muted:#53677f; --line:rgba(0,0,0,.12); --shadow:0 20px 60px rgba(25,70,120,.16); background:linear-gradient(120deg,#f8fbff,#eaf5ff)}
+  .topbar{position:sticky; top:0; z-index:50; backdrop-filter:blur(18px); background:rgba(7,17,31,.75); border-bottom:1px solid var(--line)}
+  .light .topbar{background:rgba(255,255,255,.75)}
+  .nav{max-width:1180px; margin:auto; display:flex; gap:14px; align-items:center; justify-content:space-between; padding:14px 18px}
+  .logo{display:flex; gap:10px; align-items:center; font-weight:900; letter-spacing:.2px}
+  .logo-badge{width:42px;height:42px;border-radius:14px;background:linear-gradient(135deg,var(--brand),var(--purple));display:grid;place-items:center;color:#00101a;font-weight:1000;box-shadow:0 0 35px rgba(0,224,255,.45)}
+  .nav-actions{display:flex;gap:10px;align-items:center;flex-wrap:wrap;justify-content:flex-end}
+  .btn{border:1px solid var(--line); background:linear-gradient(135deg,rgba(255,255,255,.09),rgba(255,255,255,.03)); color:var(--text); padding:10px 14px; border-radius:999px; cursor:pointer; font-weight:800; box-shadow:none}
+  .btn:hover{transform:translateY(-1px); border-color:rgba(0,224,255,.5)}
+  .hero{max-width:1180px;margin:0 auto;padding:55px 18px 28px;display:grid;grid-template-columns:1.15fr .85fr;gap:24px;align-items:center}
+  .hero-card{background:linear-gradient(135deg,rgba(16,35,59,.86),rgba(21,49,80,.62)); border:1px solid var(--line); border-radius:34px; box-shadow:var(--shadow); padding:34px; position:relative; overflow:hidden}
+  .hero-card:before{content:"";position:absolute;width:280px;height:280px;border-radius:50%;background:radial-gradient(circle,rgba(0,224,255,.26),transparent 68%);right:-90px;top:-90px}
+  .tag{display:inline-flex;align-items:center;gap:8px;border:1px solid rgba(0,224,255,.35);background:rgba(0,224,255,.09);color:var(--brand);padding:8px 12px;border-radius:999px;font-weight:900;font-size:14px}
+  h1{font-size:clamp(30px,5vw,58px);line-height:1.15;margin:18px 0 16px;font-weight:1000;letter-spacing:-.6px}
+  h2{font-size:clamp(25px,3vw,38px);line-height:1.25;margin:0 0 12px;font-weight:1000;color:var(--text)}
+  h3{font-size:22px;margin:22px 0 10px;color:#dff8ff}
+  .light h3{color:#0b4c78}
+  .lead{font-size:18px;color:var(--muted);max-width:780px}
+  .hero-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin-top:18px}
+  .stat{background:rgba(255,255,255,.07);border:1px solid var(--line);border-radius:18px;padding:16px}
+  .stat b{display:block;font-size:26px;color:var(--accent);line-height:1.2}.stat span{color:var(--muted);font-weight:700;font-size:13px}
+  .searchbox{max-width:1180px;margin:0 auto 18px;padding:0 18px;display:flex;gap:10px;align-items:center}
+  .searchbox input{width:100%;padding:16px 18px;border-radius:18px;border:1px solid var(--line);background:rgba(255,255,255,.08);color:var(--text);outline:none;font-size:16px}
+  .layout{max-width:1180px;margin:auto;padding:0 18px 80px;display:grid;grid-template-columns:290px 1fr;gap:20px;align-items:start}
+  .sidebar{position:sticky;top:88px;background:rgba(16,35,59,.72);border:1px solid var(--line);border-radius:24px;padding:16px;box-shadow:var(--shadow);max-height:calc(100vh - 106px);overflow:auto}
+  .light .sidebar,.light .hero-card{background:rgba(255,255,255,.86)}
+  .toc a{display:block;padding:10px 12px;border-radius:14px;color:var(--muted);font-weight:800;font-size:14px;margin:2px 0}.toc a:hover,.toc a.active{background:rgba(0,224,255,.12);color:var(--brand)}
+  .content{display:grid;gap:20px}
+  .section{background:linear-gradient(145deg,rgba(16,35,59,.86),rgba(13,27,46,.72));border:1px solid var(--line);border-radius:26px;padding:26px;box-shadow:var(--shadow);position:relative;overflow:hidden}
+  .light .section{background:rgba(255,255,255,.9)}
+  .section:after{content:"";position:absolute;inset:auto -80px -120px auto;width:250px;height:250px;border-radius:50%;background:radial-gradient(circle,rgba(255,184,77,.12),transparent 65%);pointer-events:none}
+  .pillrow{display:flex;gap:9px;flex-wrap:wrap;margin:12px 0}.pill{padding:8px 12px;border-radius:999px;background:rgba(255,255,255,.08);border:1px solid var(--line);font-weight:800;color:var(--muted);font-size:13px}
+  .grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.grid3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+  .card{background:rgba(255,255,255,.06);border:1px solid var(--line);border-radius:20px;padding:18px;position:relative;z-index:1}.light .card{background:#f8fbff}
+  .card h4{margin:0 0 8px;font-size:18px;color:var(--accent)}.card p{margin:0;color:var(--muted)}
+  .note{border-left:5px solid var(--brand);background:rgba(0,224,255,.09);border-radius:16px;padding:15px 16px;color:var(--muted);font-weight:700;margin:14px 0}
+  .warn{border-left-color:var(--accent);background:rgba(255,184,77,.11)}
+  table{width:100%;border-collapse:separate;border-spacing:0;overflow:hidden;border-radius:18px;border:1px solid var(--line);margin:14px 0;background:rgba(255,255,255,.04)}
+  th,td{padding:13px 14px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}th{background:rgba(0,224,255,.12);color:var(--brand);font-weight:1000}tr:last-child td{border-bottom:0}
+  .mapbox{display:grid;gap:10px;background:linear-gradient(135deg,rgba(0,224,255,.10),rgba(167,139,250,.10));border:1px solid var(--line);border-radius:22px;padding:18px}
+  .flow{display:flex;gap:12px;flex-wrap:wrap;align-items:center}.flow span{background:rgba(255,255,255,.08);border:1px solid var(--line);padding:10px 12px;border-radius:14px;font-weight:900}.arrow{color:var(--accent);font-size:22px;font-weight:1000}
+  .accordion{border:1px solid var(--line);border-radius:18px;margin:10px 0;overflow:hidden;background:rgba(255,255,255,.04)}
+  .acc-head{padding:15px 16px;cursor:pointer;display:flex;justify-content:space-between;gap:10px;font-weight:1000;color:var(--brand)}
+  .acc-body{display:none;padding:0 16px 16px;color:var(--muted)}.accordion.open .acc-body{display:block}
+  .quiz-card{border:1px solid var(--line);border-radius:22px;padding:18px;background:rgba(255,255,255,.06)}
+  .option{display:block;width:100%;text-align:left;margin:9px 0;padding:12px 14px;border-radius:15px;border:1px solid var(--line);background:rgba(255,255,255,.06);color:var(--text);cursor:pointer;font-weight:800}.option.correct{border-color:rgba(72,226,138,.8);background:rgba(72,226,138,.15)}.option.wrong{border-color:rgba(255,107,122,.8);background:rgba(255,107,122,.12)}
+  .score{font-size:22px;font-weight:1000;color:var(--accent)}
+  .flash{min-height:170px;border:1px dashed rgba(0,224,255,.5);border-radius:22px;padding:24px;display:grid;place-items:center;text-align:center;background:rgba(0,224,255,.07);cursor:pointer;font-weight:1000;font-size:20px}
+  .progress{position:fixed;left:0;top:0;height:4px;background:linear-gradient(90deg,var(--brand),var(--accent));z-index:100;width:0%}
+  .hidden{display:none!important}.small{font-size:13px;color:var(--muted)}
+  .kbd{font-family:Consolas,monospace;background:rgba(255,255,255,.1);border:1px solid var(--line);padding:2px 7px;border-radius:8px;color:var(--accent)}
+  .footer{max-width:1180px;margin:0 auto 30px;padding:0 18px;color:var(--muted)}
+  @media(max-width:980px){.hero{grid-template-columns:1fr}.layout{grid-template-columns:1fr}.sidebar{position:relative;top:auto;max-height:none}.grid,.grid3{grid-template-columns:1fr}.hero-grid{grid-template-columns:1fr}}
+  @media print{.topbar,.sidebar,.searchbox,.btn,.quiz-card{display:none!important}body{background:#fff;color:#000}.layout,.hero{display:block}.section,.hero-card{box-shadow:none;border:1px solid #ddd;background:#fff;color:#000;break-inside:avoid}a{color:#000}}
+</style>
+</head>
+<body>
+<div class="progress" id="progress"></div>
+<header class="topbar">
+  <div class="nav">
+    <div class="logo"><div class="logo-badge">AP</div><div>Group-II Geography<br><span class="small">తెలుగు పూర్తి నోట్స్</span></div></div>
+    <div class="nav-actions">
+      <button class="btn" onclick="toggleTheme()">🌙/☀️ Mode</button>
+      <button class="btn" onclick="window.print()">🖨️ Print / PDF</button>
+      <a class="btn" href="#quiz">📝 Quiz</a>
+    </div>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="hero-card">
+    <span class="tag">📍 APPSC Group-II Geography 30 Marks</span>
+    <h1>ఆంధ్రప్రదేశ్ జియోగ్రఫీ — పూర్తిస్థాయి తెలుగు నోట్స్</h1>
+    <p class="lead">APPSC Group-II Screening Test Geography syllabus ప్రకారం General & Physical Geography, India & AP physiography, climate, drainage, soils, vegetation, economic geography, human geography, disasters అన్నీ exam-oriented విధంగా ఇక్కడ ఒకే వెబ్‌పేజీలో ఇచ్చాం.</p>
+    <div class="pillrow">
+      <span class="pill">✅ సిలబస్ కవరేజ్</span><span class="pill">✅ AP Updated Data</span><span class="pill">✅ Revision Tables</span><span class="pill">✅ MCQs</span><span class="pill">✅ Flash Cards</span>
+    </div>
+    <div class="note warn">గమనిక: ఏ నోట్స్ చదివినా ఉద్యోగం 100% guarantee అని చెప్పడం సాధ్యం కాదు. కానీ ఈ నోట్స్ + previous papers + mock tests + current affairs revision చేస్తే Geographyలో strong score చేయడానికి సహాయం అవుతుంది.</div>
+  </div>
+  <div class="hero-card">
+    <h2>AP Quick Facts</h2>
+    <div class="hero-grid">
+      <div class="stat"><b>1,62,970</b><span>చ.కి.మీ. విస్తీర్ణం</span></div>
+      <div class="stat"><b>26</b><span>జిల్లాలు</span></div>
+      <div class="stat"><b>974 km</b><span>కోస్తా రేఖ</span></div>
+      <div class="stat"><b>304</b><span>జనసాంద్రత / చ.కి.మీ. — 2011</span></div>
+    </div>
+    <p class="small">ప్రధాన ఆధారం: AP Socio Economic Survey 2024–25.</p>
+  </div>
+</section>
+
+<div class="searchbox">
+  <input id="searchInput" placeholder="🔍 Search: గోదావరి, నేలలు, వర్షపాతం, డెల్టా, చక్రవాతం..." oninput="searchSections()" />
+</div>
+
+<main class="layout">
+  <aside class="sidebar">
+    <b>📚 Contents</b>
+    <nav class="toc" id="toc">
+      <a href="#syllabus">1. సిలబస్ మ్యాప్</a>
+      <a href="#ap-profile">2. AP భౌగోళిక ప్రొఫైల్</a>
+      <a href="#physical">3. భౌతిక భూగోళశాస్త్రం</a>
+      <a href="#india-ap">4. India & AP Physiography</a>
+      <a href="#climate">5. Climate & Monsoons</a>
+      <a href="#drainage">6. Drainage System</a>
+      <a href="#soils">7. Soils & Land Use</a>
+      <a href="#vegetation">8. Vegetation & Biodiversity</a>
+      <a href="#economic">9. Economic Geography</a>
+      <a href="#human">10. Human Geography</a>
+      <a href="#disasters">11. Disasters</a>
+      <a href="#revision">12. Revision Tables</a>
+      <a href="#flashcards">13. Flash Cards</a>
+      <a href="#quiz">14. MCQ Practice</a>
+      <a href="#sources">15. Sources</a>
+    </nav>
+  </aside>
+
+  <section class="content" id="content">
+    <article class="section searchable" id="syllabus">
+      <h2>1. APPSC Group-II Geography సిలబస్ మ్యాప్</h2>
+      <p>Group-II Screening Testలో Geography 30 marks. ప్రశ్నలు ఎక్కువగా concept + AP application + current data రూపంలో వస్తాయి. కాబట్టి ప్రతి టాపిక్‌ను “Definition → India example → AP example → exam fact” అనే విధంగా చదవాలి.</p>
+      <div class="grid3">
+        <div class="card"><h4>General & Physical Geography</h4><p>Earth in Solar System, Interior of Earth, landforms, atmosphere, climate, ocean water — tides, waves, currents.</p></div>
+        <div class="card"><h4>India & AP Geography</h4><p>Physiographic features, climate, drainage, soils, vegetation, hazards, disaster management.</p></div>
+        <div class="card"><h4>Economic & Human Geography</h4><p>Natural resources, agriculture, industries, transport, tourism, trade, HDI, demographics, urbanization, migration, tribes, languages.</p></div>
+      </div>
+      <div class="mapbox">
+        <b>Exam Preparation Formula:</b>
+        <div class="flow"><span>Concept</span><span class="arrow">→</span><span>Map Location</span><span class="arrow">→</span><span>AP Example</span><span class="arrow">→</span><span>Current Data</span><span class="arrow">→</span><span>MCQ Practice</span></div>
+      </div>
+    </article>
+
+    <article class="section searchable" id="ap-profile">
+      <h2>2. ఆంధ్రప్రదేశ్ భౌగోళిక ప్రొఫైల్</h2>
+      <p>ఆంధ్రప్రదేశ్ భారతదేశ ఆగ్నేయ భాగంలో ఉంది. తూర్పున బంగాళాఖాతం, ఉత్తరాన ఒడిశా/ఛత్తీస్‌గఢ్ ప్రాంతాలు, వాయువ్యంలో తెలంగాణ, దక్షిణాన తమిళనాడు, నైరుతిలో కర్ణాటకతో సరిహద్దులు ఉన్నాయి. APని భౌగోళికంగా Coastal Andhra, Uttarandhra/Eastern Ghats tribal belt, Rayalaseema plateau అనే కోణాల్లో అర్థం చేసుకుంటే ప్రశ్నలు సులభం అవుతాయి.</p>
+      <table>
+        <tr><th>అంశం</th><th>గుర్తుంచుకోవాల్సిన విషయం</th></tr>
+        <tr><td>విస్తీర్ణం</td><td>1,62,970 sq.km; దేశంలో 8వ పెద్ద రాష్ట్రం.</td></tr>
+        <tr><td>జిల్లాలు</td><td>26 జిల్లాలు.</td></tr>
+        <tr><td>కోస్తా రేఖ</td><td>974 km; AP Socio Economic Survey ప్రకారం దేశంలో మూడవ పొడవైన coastline.</td></tr>
+        <tr><td>ప్రధాన భౌగోళిక భాగాలు</td><td>తూర్పు తీర మైదానం, తూర్పు కనుమలు, రాయలసీమ పీఠభూమి.</td></tr>
+        <tr><td>ప్రధాన నదులు</td><td>గోదావరి, కృష్ణా, పెన్నా, వంశధారా, నాగావళి, గుండ్లకమ్మ, స్వర్ణముఖి.</td></tr>
+        <tr><td>ప్రధాన సరస్సులు</td><td>కొల్లేరు, పులికాట్; కొల్లేరు fresh-water lake, పులికాట్ brackish/salt water lagoon.</td></tr>
+      </table>
+      <div class="note">AP Geographyలో “డెల్టాలు + తూర్పు కనుమలు + కోస్తా విపత్తులు + రాయలసీమ వర్షాభావం” ఇవి నాలుగు repeated themes.</div>
+    </article>
+
+    <article class="section searchable" id="physical">
+      <h2>3. General & Physical Geography — Core Notes</h2>
+      <h3>3.1 Earth in Solar System</h3>
+      <div class="grid">
+        <div class="card"><h4>భూమి స్థానం</h4><p>సూర్యుని నుండి మూడవ గ్రహం. జీవానికి అనుకూలమైన ఉష్ణోగ్రత, నీరు, వాతావరణం ఉండటం వల్ల “Blue Planet” అని పిలుస్తారు.</p></div>
+        <div class="card"><h4>Rotation & Revolution</h4><p>Rotation వల్ల day/night; Revolution + axial tilt వల్ల seasons. Indiaలో monsoon systemకు seasonal pressure changes ముఖ్యమైనవి.</p></div>
+      </div>
+      <h3>3.2 Interior of Earth</h3>
+      <table><tr><th>పొర</th><th>లక్షణం</th><th>Exam Point</th></tr><tr><td>Crust</td><td>బాహ్య ఘన పొర; continental crust మందంగా, oceanic crust పలుచగా ఉంటుంది.</td><td>భూకంపాలు, అగ్నిపర్వతాలు lithosphere plate boundaries వద్ద ఎక్కువ.</td></tr><tr><td>Mantle</td><td>Crust కింద ఉన్న మందమైన పొర; convection currents tectonic plates కదలికకు సహాయం చేస్తాయి.</td><td>Plate tectonics conceptకు base.</td></tr><tr><td>Core</td><td>Outer core liquid, inner core solid; iron-nickel అధికం.</td><td>Earth magnetic fieldతో సంబంధం.</td></tr></table>
+      <h3>3.3 Landforms</h3>
+      <p>Plateaus, plains, mountains, valleys, deltas, coastal landforms అన్నీ AP Geographyలో కనిపిస్తాయి. Godavari-Krishna deltas alluvial fertilityకి ఉదాహరణ; Eastern Ghats dissected hillsకి ఉదాహరణ; Rayalaseema plateau drought-prone plateauకి ఉదాహరణ.</p>
+      <div class="grid3"><div class="card"><h4>Mountains</h4><p>Fold, block, volcanic mountains. Indiaలో Himalayas young fold mountains.</p></div><div class="card"><h4>Plateaus</h4><p>ఎత్తైన సమతల భూభాగాలు. Deccan plateauలో భాగంగా Rayalaseema rocky plateau.</p></div><div class="card"><h4>Plains</h4><p>నదులు తెచ్చే alluviumతో ఏర్పడిన సారవంతమైన ప్రాంతాలు. APలో Godavari-Krishna deltas.</p></div></div>
+      <h3>3.4 Atmosphere & Climate</h3>
+      <p>Troposphereలో weather జరుగుతుంది. Stratosphereలో ozone layer ఉంటుంది. Pressure belts, winds, humidity, temperature, rainfall కలిసి climateను నిర్ణయిస్తాయి. APలో coastal humidity ఎక్కువ; Rayalaseemaలో temperature range ఎక్కువ, rainfall తక్కువ.</p>
+      <h3>3.5 Ocean Water: Tides, Waves, Currents</h3>
+      <p>చంద్రుడు, సూర్యుని గురుత్వాకర్షణ వల్ల tides; గాలి ప్రభావంతో waves; temperature, salinity, wind, Coriolis force వల్ల ocean currents. AP coastlineలో cyclones, storm surges, coastal erosion వంటి అంశాలు ocean-atmosphere interactionతో సంబంధం కలిగి ఉంటాయి.</p>
+    </article>
+
+    <article class="section searchable" id="india-ap">
+      <h2>4. India & Andhra Pradesh Physiography</h2>
+      <h3>4.1 భారతదేశ ప్రధాన భౌగోళిక విభాగాలు</h3>
+      <table><tr><th>విభాగం</th><th>లక్షణం</th><th>APతో సంబంధం</th></tr><tr><td>హిమాలయాలు</td><td>Young fold mountains, glaciers, perennial rivers.</td><td>Direct APలో లేవు; కానీ Indian climate/monsoonపై ప్రభావం.</td></tr><tr><td>Indo-Gangetic Plains</td><td>Alluvial, fertile, densely populated.</td><td>AP డెల్టా మైదానాలతో పోలిక.</td></tr><tr><td>Peninsular Plateau</td><td>Ancient stable landmass, minerals, black/red soils.</td><td>Rayalaseema మరియు Eastern Ghats ఈ peninsular characterలో భాగం.</td></tr><tr><td>Coastal Plains</td><td>Eastern & Western coastal plains.</td><td>AP తూర్పు తీర మైదానం అత్యంత exam-important.</td></tr><tr><td>Islands</td><td>Andaman-Nicobar, Lakshadweep.</td><td>Cyclones, ocean currents, ports వంటి topicsలో link.</td></tr></table>
+      <h3>4.2 AP Physiographic Divisions</h3>
+      <div class="grid">
+        <div class="card"><h4>తూర్పు తీర మైదానం</h4><p>Bay of Bengal వెంట ఉన్న మైదాన ప్రాంతం. Godavari, Krishna, Penna deltas వల్ల సారవంతమైన alluvial soils ఏర్పడ్డాయి. Agriculture, aquaculture, ports, cyclone risk ఇక్కడ ముఖ్యమైనవి.</p></div>
+        <div class="card"><h4>తూర్పు కనుమలు</h4><p>Discontinuous hill ranges. Papikonda, Nallamala, Seshachalam, Velikonda, Erramala వంటి భాగాలు APలో ఉంటాయి. Forests, biodiversity, tribal settlements, mineralsకు సంబంధం.</p></div>
+        <div class="card"><h4>రాయలసీమ పీఠభూమి</h4><p>Anantapur, Kurnool, Kadapa, Chittoor/Tirupati ప్రాంతాల్లో rocky plateau, red soils, low rainfall, drought tendency. Groundnut, horticulture, micro-irrigation ఇక్కడ exam focus.</p></div>
+        <div class="card"><h4>డెల్టాలు & లగూన్లు</h4><p>గోదావరి-కృష్ణా డెల్టాలు rice bowl character కలిగి ఉంటాయి. కొల్లేరు lake Krishna-Godavari delta మధ్య ఉంది. పులికాట్ lagoon Nellore-Tirupati coast వద్ద ఉంది.</p></div>
+      </div>
+      <div class="note">Map practice: Srikakulam → Visakhapatnam → Kakinada → Godavari delta → Krishna delta → Nellore coast → Rayalaseema plateau అనే mental map తయారు చేసుకోండి.</div>
+    </article>
+
+    <article class="section searchable" id="climate">
+      <h2>5. Climate, Rainfall & Monsoons</h2>
+      <p>APలో tropical monsoon climate ఉంది. Temperature, rainfall, humidity ప్రాంతాన్ని బట్టి మారుతుంది. Coastal beltలో humidity ఎక్కువ; Rayalaseemaలో semi-arid character ఎక్కువ. South-West monsoon June–September, North-East monsoon October–December సమయంలో rainfall అందుతుంది.</p>
+      <table><tr><th>Season</th><th>కాలం</th><th>లక్షణాలు</th></tr><tr><td>Summer</td><td>March–May</td><td>Heat waves, high temperature, thunderstorms. Rayalaseemaలో అధిక ఉష్ణోగ్రతలు సాధారణం.</td></tr><tr><td>South-West Monsoon</td><td>June–September</td><td>రాష్ట్రానికి ప్రధాన rainfall season. 2024లో SW monsoon actual 681.6 mm, normal 574.7 mm కంటే 18.6% ఎక్కువ.</td></tr><tr><td>North-East Monsoon</td><td>October–December</td><td>దక్షిణ కోస్తా, Rayalaseemaకి ముఖ్యమైన rainfall. 2024లో actual 278.7 mm; normal 285.3 mm కంటే 2.3% deficit.</td></tr><tr><td>Winter</td><td>January–February</td><td>మితమైన చలి; coastal moderation వల్ల extremes తక్కువ.</td></tr></table>
+      <h3>Rainfall Distribution — Exam Logic</h3>
+      <div class="grid3"><div class="card"><h4>Coastal Andhra</h4><p>Sea influence + cyclones వల్ల heavy rainfall/flood chance.</p></div><div class="card"><h4>North Coastal & Agency</h4><p>Orographic effect + forests; tribal geographyతో link.</p></div><div class="card"><h4>Rayalaseema</h4><p>Rain-shadow tendency, drought vulnerability; irrigation projects and micro-irrigation important.</p></div></div>
+      <div class="note">AP Socio Economic Survey 2024–25 ప్రకారం June–December 2024 rainfall 960.3 mm, normal 860.0 mm కంటే 11.7% ఎక్కువ.</div>
+    </article>
+
+    <article class="section searchable" id="drainage">
+      <h2>6. Drainage System — నదులు, డెల్టాలు, జలవనరులు</h2>
+      <p>AP drainage ఎక్కువగా Bay of Bengal వైపు ప్రవహించే east-flowing riversతో ఉంటుంది. నదుల ప్రవాహం, reservoirs, deltas, irrigation command areas, floods ఇవన్నీ geography + economy రెండింటికీ ముఖ్యమైనవి.</p>
+      <table><tr><th>నది</th><th>ప్రాధాన్యం</th><th>గుర్తుంచుకోండి</th></tr><tr><td>గోదావరి</td><td>దక్షిణ గంగా అని పిలుస్తారు; APలో Papikondalu, Polavaram, Dowleswaram barrage, delta agriculture.</td><td>Tributaries: Pranahita, Indravati, Sabari. Godavari delta = rice, aquaculture, mangroves.</td></tr><tr><td>కృష్ణా</td><td>Srisailam, Nagarjuna Sagar, Prakasam Barrage; Krishna delta irrigation.</td><td>Tributaries: Bhima, Tungabhadra, Musi. Vijayawada వద్ద Prakasam Barrage.</td></tr><tr><td>పెన్నా</td><td>Rayalaseema–South Coastal drainage; Gandikota gorge, Somasila project.</td><td>Low and variable flow; drought geographyలో relevant.</td></tr><tr><td>వంశధారా</td><td>North Coastal APలో ముఖ్యమైన నది.</td><td>Srikakulam ప్రాంత irrigation/flood issues.</td></tr><tr><td>నాగావళి</td><td>Odisha నుండి APలోకి వస్తుంది.</td><td>North Andhra drainage topicలో repeated.</td></tr><tr><td>స్వర్ణముఖి</td><td>Tirupati/Sri Kalahasti ప్రాంతంతో సంబంధం.</td><td>Short coastal river.</td></tr></table>
+      <h3>Lakes & Wetlands</h3>
+      <div class="grid"><div class="card"><h4>కొల్లేరు సరస్సు</h4><p>Krishna-Godavari deltas మధ్య ఉన్న freshwater lake. Migratory birds, Ramsar wetland, agriculture-aquaculture encroachment issuesతో examలో వస్తుంది.</p></div><div class="card"><h4>పులికాట్ సరస్సు</h4><p>Indiaలో పెద్ద brackish water lagoonల్లో ఒకటి; AP-Tamil Nadu border ప్రాంతం. Flamingos, Nelapattu bird sanctuaryతో link.</p></div></div>
+      <h3>Watershed Logic</h3>
+      <p>Watershed అనేది ఒక నిర్దిష్ట outlet వైపు నీరు ప్రవహించే భూభాగం. Rayalaseemaలో watershed development, farm ponds, check dams, micro-irrigation drought managementకు ముఖ్యమైనవి.</p>
+    </article>
+
+    <article class="section searchable" id="soils">
+      <h2>7. Soils, Land Use & Agro-Climatic Zones</h2>
+      <h3>7.1 AP Soil Types</h3>
+      <table><tr><th>Soil</th><th>ప్రాంతం</th><th>Suitable Crops / Exam Point</th></tr><tr><td>Alluvial soils</td><td>Godavari, Krishna, Penna deltas; coastal plains.</td><td>Paddy, sugarcane, banana, vegetables; high fertility.</td></tr><tr><td>Red soils</td><td>Rayalaseema, uplands, Eastern Ghats slopes.</td><td>Groundnut, millets, pulses; low humus, irrigation అవసరం.</td></tr><tr><td>Black cotton soils</td><td>Parts of Kurnool, Prakasam, Guntur, Krishna uplands.</td><td>Cotton, chilli, tobacco; water retention ఎక్కువ.</td></tr><tr><td>Laterite soils</td><td>High rainfall/hill areas.</td><td>Cashew, coffee, plantation crops in suitable pockets.</td></tr><tr><td>Coastal sandy/saline soils</td><td>Coastal belt, lagoons, estuaries.</td><td>Coconut, cashew; salinity management important.</td></tr></table>
+      <h3>7.2 Land Utilisation 2023–24</h3>
+      <table><tr><th>Category</th><th>Area / Share</th><th>Meaning</th></tr><tr><td>Net area sown incl. fish culture</td><td>49.55 lakh ha — 30.40%</td><td>Agriculture + fish cultureలో వినియోగమైన భూమి.</td></tr><tr><td>Forest</td><td>36.88 lakh ha — 22.63%</td><td>Ecology, rainfall, tribes, biodiversityతో link.</td></tr><tr><td>Current fallow</td><td>24.29 lakh ha — 14.90%</td><td>ఒక సంవత్సరంలో పంట వేయని భూమి.</td></tr><tr><td>Non-agricultural uses</td><td>20.93 lakh ha — 12.84%</td><td>Urbanization, industry, roads, settlements.</td></tr><tr><td>Barren & uncultivable</td><td>13.35 lakh ha — 8.19%</td><td>Rocky/dry/inaccessible lands.</td></tr></table>
+      <h3>7.3 Agro-Climatic Zones</h3>
+      <table><tr><th>Zone</th><th>Old district examples</th><th>Focus</th></tr><tr><td>North Coastal Zone</td><td>Srikakulam, Vizianagaram, Visakhapatnam</td><td>Rice, cashew, rainfed + coastal cyclone risk.</td></tr><tr><td>Godavari Zone</td><td>East & West Godavari</td><td>Delta paddy, aquaculture, coconut, horticulture.</td></tr><tr><td>Krishna Zone</td><td>Krishna, Guntur, Prakasam</td><td>Paddy, chilli, tobacco, aquaculture.</td></tr><tr><td>Southern Zone</td><td>Chittoor, YSR Kadapa, SPS Nellore</td><td>Mango, groundnut, paddy in irrigated pockets.</td></tr><tr><td>Scarce Rainfall Zone</td><td>Kurnool, Anantapuramu</td><td>Drought-prone, groundnut, millets, micro-irrigation.</td></tr><tr><td>High altitude & tribal areas</td><td>Agency/highland areas</td><td>Coffee, turmeric, millets, forest-based livelihoods.</td></tr></table>
+      <div class="note">APలో soil formation climate, altitude, bedrock మీద ఆధారపడుతుంది. Socio Economic Survey ప్రకారం 22 soil categories ఉండగా 10 predominant categories 88% కంటే ఎక్కువ ప్రాంతాన్ని కవర్ చేస్తాయి.</div>
+    </article>
+
+    <article class="section searchable" id="vegetation">
+      <h2>8. Vegetation, Forests & Biodiversity</h2>
+      <p>Vegetation అంటే natural plant cover. APలో climate, rainfall, altitude, soil ఆధారంగా dry deciduous forests, moist deciduous pockets, thorn scrub, mangroves, coastal vegetation కనిపిస్తాయి.</p>
+      <div class="grid">
+        <div class="card"><h4>Tropical Dry Deciduous</h4><p>Nallamala, Seshachalam, Eastern Ghats ప్రాంతాల్లో teak, bamboo, neem, terminalia వంటి species.</p></div>
+        <div class="card"><h4>Red Sanders</h4><p>Seshachalam hillsలో ప్రసిద్ధి. Conservation + smuggling control exam topic.</p></div>
+        <div class="card"><h4>Mangroves</h4><p>Godavari-Krishna estuariesలో mangroves. Cyclone protection, fish breeding, blue carbonకు ఉపయోగం.</p></div>
+        <div class="card"><h4>Thorn/Scrub</h4><p>Rayalaseema dry regionsలో xerophytic vegetation; low rainfall adaptation.</p></div>
+      </div>
+      <h3>Protected Areas — Must Remember</h3>
+      <table><tr><th>Protected area</th><th>ప్రాంతం/లక్షణం</th></tr><tr><td>Nagarjunasagar-Srisailam Tiger Reserve</td><td>భారతదేశంలో పెద్ద tiger landscapesలో ఒకటి; Nallamala forests.</td></tr><tr><td>Seshachalam Biosphere Reserve</td><td>Red Sanders, biodiversity; Tirupati-Kurnool circles.</td></tr><tr><td>Coringa Wildlife Sanctuary</td><td>Mangroves, estuarine ecology; Kakinada/Godavari delta.</td></tr><tr><td>Kolleru Wildlife Sanctuary</td><td>Wetland birds, freshwater ecosystem.</td></tr><tr><td>Sri Venkateswara National Park</td><td>Tirupati hill ecology, endemic species.</td></tr></table>
+      <div class="note">AP Socio Economic Survey ప్రకారం state notified forest area 37,221.11 sq.km; stateలో one Tiger Reserve, one Elephant Reserve, one Biosphere Reserve, 3 National Parks, 13 Wildlife Sanctuaries ఉన్నాయి.</div>
+    </article>
+
+    <article class="section searchable" id="economic">
+      <h2>9. Economic Geography of India & AP</h2>
+      <h3>9.1 Natural Resources</h3>
+      <p>Natural resources distribution geographyకి core. Minerals, forests, soil, water, coastline, renewable energy potential ఇవన్నీ AP economyని ప్రభావితం చేస్తాయి.</p>
+      <table><tr><th>Resource</th><th>AP Examples</th><th>Importance</th></tr><tr><td>Minerals</td><td>Barytes — Mangampeta; limestone — cement belt; granite; beach sand minerals; manganese; silica; uranium — Tummalapalle.</td><td>Cement, ceramics, metallurgy, exports, industrial corridors.</td></tr><tr><td>Water</td><td>Godavari, Krishna, Penna basins; Polavaram, Srisailam, Nagarjuna Sagar, Somasila, Prakasam Barrage.</td><td>Irrigation, hydropower, drinking water, flood control.</td></tr><tr><td>Coastline</td><td>974 km coast, ports, fisheries, aquaculture, beach tourism.</td><td>Port-led development, trade, cyclone management.</td></tr><tr><td>Forests</td><td>Nallamala, Eastern Ghats, Seshachalam, mangroves.</td><td>Biodiversity, tribal livelihoods, carbon sink, tourism.</td></tr><tr><td>Renewable energy</td><td>Solar in Rayalaseema, wind in suitable uplands/coastal areas.</td><td>Green energy, industrial sustainability.</td></tr></table>
+      <h3>9.2 Agriculture & Agro-Based Activities</h3>
+      <div class="grid3"><div class="card"><h4>Paddy</h4><p>Godavari-Krishna deltas, irrigated coastal plains; AP food securityలో కీలకం.</p></div><div class="card"><h4>Chilli</h4><p>Guntur-Palnadu belt famous; exports, spice economy.</p></div><div class="card"><h4>Groundnut</h4><p>Anantapur/Rayalaseema drylandsలో important rainfed crop.</p></div><div class="card"><h4>Horticulture</h4><p>Mango, banana, tomato, oil palm, coconut, cashew, coffee — crop diversificationలో focus.</p></div><div class="card"><h4>Aquaculture</h4><p>Godavari-Krishna delta, coastal districtsలో shrimp/fish farming.</p></div><div class="card"><h4>Millets</h4><p>Drought-resilient crops; Rayalaseema/tribal areasలో relevant.</p></div></div>
+      <h3>9.3 Industrial Geography</h3>
+      <table><tr><th>Region/Node</th><th>Industries / Role</th></tr><tr><td>Visakhapatnam</td><td>Port, steel, shipbuilding, petroleum, IT, tourism, pharma/industrial ecosystem.</td></tr><tr><td>Kakinada</td><td>Port, petrochemicals, fisheries/aquaculture, food processing.</td></tr><tr><td>Vijayawada–Guntur–Amaravati</td><td>Logistics, agro-processing, education, services, governance hub.</td></tr><tr><td>Sri City / Tirupati belt</td><td>Electronics, auto components, logistics, tourism/spiritual economy.</td></tr><tr><td>Rayalaseema</td><td>Cement, minerals, solar energy, horticulture processing.</td></tr></table>
+      <h3>9.4 Transport, Communication, Tourism & Trade</h3>
+      <p>APకి long coastline, ports, national highways, rail links, airports వల్ల logistics advantage ఉంది. Tourismలో beaches, hill tourism, temple tourism, Buddhist heritage, eco-tourism, heritage sites అన్నీ ఉన్నాయి.</p>
+      <table><tr><th>Tourism Type</th><th>Examples</th></tr><tr><td>Spiritual</td><td>Tirupati, Srisailam, Vijayawada Kanaka Durga, Simhachalam, Annavaram.</td></tr><tr><td>Eco/Hill</td><td>Araku Valley, Borra Caves, Lambasingi, Papikondalu.</td></tr><tr><td>Beach</td><td>Rushikonda, Suryalanka, Mypadu, Manginapudi.</td></tr><tr><td>Heritage/Buddhist</td><td>Amaravati, Nagarjunakonda, Undavalli caves, Lepakshi, Gandikota.</td></tr></table>
+    </article>
+
+    <article class="section searchable" id="human">
+      <h2>10. Human Geography of India & AP</h2>
+      <p>Human geography అంటే population, settlement, migration, language, religion, tribes, urbanization, human development వంటి అంశాల భౌగోళిక అధ్యయనం.</p>
+      <h3>10.1 AP Demographic Indicators — 2011 Census</h3>
+      <table><tr><th>Indicator</th><th>AP</th><th>Exam Meaning</th></tr><tr><td>Population Rank</td><td>10th in India; 4.09% national share</td><td>AP population size moderate-high.</td></tr><tr><td>Density</td><td>304 persons/sq.km</td><td>India average 382 కంటే తక్కువ.</td></tr><tr><td>Sex Ratio</td><td>997</td><td>National average 943 కంటే మెరుగ్గా ఉంది.</td></tr><tr><td>Literacy</td><td>67.35%</td><td>National average 72.98% కంటే తక్కువ; female literacy 59.96%.</td></tr><tr><td>Urbanization</td><td>29.47%</td><td>2001లో 24.13% నుండి పెరిగింది.</td></tr></table>
+      <h3>10.2 Urbanization & Migration</h3>
+      <p>Urbanization అంటే పట్టణ జనాభా శాతం పెరగడం. Visakhapatnam, Vijayawada, Guntur, Tirupati, Kurnool, Nellore, Kakinada వంటి నగరాలు services, industry, education, ports, tourism వల్ల పెరుగుతున్నాయి. Migrationలో rural-to-urban, inter-district, seasonal labour, education/jobs migration ముఖ్యమైనవి.</p>
+      <div class="grid"><div class="card"><h4>Urban Push Factors</h4><p>Dry agriculture, employment scarcity, education/health services అవసరం.</p></div><div class="card"><h4>Urban Pull Factors</h4><p>Jobs, colleges, hospitals, transport, IT/services, ports and industries.</p></div></div>
+      <h3>10.3 Tribal, Linguistic & Religious Groups</h3>
+      <p>APలో ప్రధాన ST groups: Koya, Chenchu, Savara, Jatapu, Konda Dora, Valmiki, Yanadi, Yerukula మొదలైనవి. Tribal settlements ఎక్కువగా Eastern Ghats/agency/highland beltsలో కనిపిస్తాయి. Official language Telugu; Urdu, Tamil, Kannada, Odia, tribal languages కూడా కొన్ని ప్రాంతాల్లో ఉన్నాయి.</p>
+      <div class="note">Tribal geographyని forests, hills, shifting cultivation, minor forest produce, health/education access, PVTGs, eco-tourism, biodiversity conservationతో link చేసి చదవండి.</div>
+    </article>
+
+    <article class="section searchable" id="disasters">
+      <h2>11. Natural Hazards & Disaster Management</h2>
+      <p>APలో geography వల్ల విభిన్న hazards ఉన్నాయి: coastal cyclones, storm surges, floods, droughts, heat waves, lightning, coastal erosion, landslides in hill areas. Disaster questionsలో cause → vulnerable area → impact → management steps తెలుసుకోవాలి.</p>
+      <table><tr><th>Disaster</th><th>Vulnerable Areas</th><th>Management</th></tr><tr><td>Cyclones & Storm Surge</td><td>North/coastal districts; low-lying coastal mandals.</td><td>Early warning, evacuation, cyclone shelters, mangrove conservation, resilient housing.</td></tr><tr><td>Floods</td><td>Godavari, Krishna, Vamsadhara, Nagavali basins; delta regions.</td><td>Reservoir operation, embankments, floodplain zoning, real-time alerts.</td></tr><tr><td>Drought</td><td>Rayalaseema, scarce rainfall zone.</td><td>Watershed, micro-irrigation, drought-resilient crops, farm ponds, groundwater management.</td></tr><tr><td>Heat Waves</td><td>Interior AP, urban heat islands, Rayalaseema.</td><td>Heat action plan, ORS/water points, work-hour adjustment, health alerts.</td></tr><tr><td>Coastal Erosion</td><td>Parts of Krishna, Kakinada, Srikakulam, Bapatla etc.</td><td>Shoreline mapping, soft engineering, mangroves, setback lines, regulation.</td></tr><tr><td>Lightning/Thunderstorms</td><td>Pre-monsoon and monsoon periods across districts.</td><td>Lightning alerts, safe shelters, public awareness, avoiding open fields.</td></tr></table>
+      <h3>Disaster Management Cycle</h3>
+      <div class="flow"><span>Prevention</span><span class="arrow">→</span><span>Mitigation</span><span class="arrow">→</span><span>Preparedness</span><span class="arrow">→</span><span>Response</span><span class="arrow">→</span><span>Recovery</span><span class="arrow">→</span><span>Build Back Better</span></div>
+      <div class="note">Cyclone questionsలో “Bay of Bengal + low pressure + warm sea surface + coastal vulnerability + early warning” అనే chain గుర్తుంచుకోండి.</div>
+    </article>
+
+    <article class="section searchable" id="revision">
+      <h2>12. High-Scoring Revision Tables</h2>
+      <h3>12.1 AP One-Line Facts</h3>
+      <table><tr><th>Fact</th><th>Answer</th></tr><tr><td>AP విస్తీర్ణం</td><td>1,62,970 sq.km</td></tr><tr><td>AP జిల్లాలు</td><td>26</td></tr><tr><td>AP coastline</td><td>974 km</td></tr><tr><td>AP ప్రధాన డెల్టాలు</td><td>Godavari & Krishna deltas</td></tr><tr><td>Freshwater lake</td><td>Kolleru</td></tr><tr><td>Brackish lagoon</td><td>Pulicat</td></tr><tr><td>Scarce rainfall zone</td><td>Kurnool, Anantapuramu old districts</td></tr><tr><td>Tiger Reserve</td><td>Nagarjunasagar-Srisailam Tiger Reserve</td></tr><tr><td>Biosphere Reserve</td><td>Seshachalam</td></tr><tr><td>Mangrove sanctuary</td><td>Coringa Wildlife Sanctuary</td></tr></table>
+      <h3>12.2 Crop–Region Match</h3>
+      <table><tr><th>Crop/Activity</th><th>Region</th><th>Reason</th></tr><tr><td>Paddy</td><td>Godavari-Krishna deltas</td><td>Alluvial soil + irrigation.</td></tr><tr><td>Groundnut</td><td>Anantapur/Rayalaseema</td><td>Dryland suitability.</td></tr><tr><td>Chilli</td><td>Guntur-Palnadu belt</td><td>Market/export specialization.</td></tr><tr><td>Aquaculture</td><td>Coastal delta districts</td><td>Backwaters, ponds, brackish water.</td></tr><tr><td>Coffee</td><td>Araku/tribal highlands</td><td>High altitude + suitable micro-climate.</td></tr></table>
+      <h3>12.3 Rivers–Projects Match</h3>
+      <table><tr><th>River</th><th>Projects/Barrages</th></tr><tr><td>Godavari</td><td>Polavaram, Dowleswaram</td></tr><tr><td>Krishna</td><td>Srisailam, Nagarjuna Sagar, Prakasam Barrage</td></tr><tr><td>Penna</td><td>Somasila, Gandikota region</td></tr><tr><td>Vamsadhara</td><td>North Coastal AP irrigation/flood relevance</td></tr></table>
+      <h3>12.4 Last-Day Revision Plan</h3>
+      <div class="grid3"><div class="card"><h4>Day 1–2</h4><p>Physical geography basics + India physiography.</p></div><div class="card"><h4>Day 3–4</h4><p>AP physiography, rivers, soils, climate, vegetation.</p></div><div class="card"><h4>Day 5–6</h4><p>Economic + human geography, disasters, current data.</p></div><div class="card"><h4>Day 7</h4><p>Tables + flashcards + 3 mock tests + wrong answers revision.</p></div></div>
+    </article>
+
+    <article class="section" id="flashcards">
+      <h2>13. Flash Cards</h2>
+      <p class="small">కార్డుపై click చేస్తే answer కనిపిస్తుంది. Next card కోసం button నొక్కండి.</p>
+      <div class="flash" id="flash" onclick="flipCard()">Start Flash Card</div>
+      <div class="pillrow"><button class="btn" onclick="nextCard()">Next Card</button><button class="btn" onclick="flipCard()">Flip</button></div>
+    </article>
+
+    <article class="section" id="quiz">
+      <h2>14. MCQ Practice — Instant Result</h2>
+      <div class="quiz-card">
+        <div class="score" id="scoreText">Score: 0 / 0</div>
+        <div id="quizBox"></div>
+        <div class="pillrow"><button class="btn" onclick="nextQuiz()">Next Question</button><button class="btn" onclick="resetQuiz()">Restart</button></div>
+      </div>
+    </article>
+
+    <article class="section searchable" id="sources">
+      <h2>15. Sources & Update Note</h2>
+      <p>ఈ నోట్స్ APPSC Group-II official syllabus, AP Socio Economic Survey 2024–25, AP Finance Department documents, standard Indian Geography concepts ఆధారంగా exam-orientedగా తయారు చేయబడ్డాయి. Dynamic data మారవచ్చు; latest notification వచ్చిన వెంటనే official APPSC notification/syllabus, AP Socio Economic Survey latest edition, state budget documents verify చేయాలి.</p>
+      <ul>
+        <li>APPSC Group-II Services Syllabus PDF — Geography 30M topics.</li>
+        <li>Government of Andhra Pradesh Finance Department — Socio Economic Survey 2024–25.</li>
+        <li>AP Socio Economic Survey 2024–25: geographic profile, rainfall, land utilisation, soils, forests, wildlife, coastline mapping.</li>
+      </ul>
+      <div class="note warn">ఈ వెబ్‌పేజీ offlineగా కూడా open అవుతుంది. Print/PDF button ద్వారా PDFగా save చేసుకోవచ్చు.</div>
+    </article>
+  </section>
+</main>
+<footer class="footer">Prepared for APPSC Group-II aspirants — AP Geography Telugu Notes. Revise daily, practice maps, and solve previous papers.</footer>
+
+<script>
+const sections=[...document.querySelectorAll('.searchable')];
+function toggleTheme(){document.body.classList.toggle('light');localStorage.setItem('geoTheme',document.body.classList.contains('light')?'light':'dark')}
+if(localStorage.getItem('geoTheme')==='light') document.body.classList.add('light');
+function searchSections(){
+  const q=document.getElementById('searchInput').value.trim().toLowerCase();
+  sections.forEach(s=>{s.classList.toggle('hidden', q && !s.innerText.toLowerCase().includes(q));});
+}
+window.addEventListener('scroll',()=>{
+  const h=document.documentElement.scrollHeight-window.innerHeight;
+  document.getElementById('progress').style.width=((scrollY/h)*100)+'%';
+  let current=''; document.querySelectorAll('.section').forEach(sec=>{if(scrollY>=sec.offsetTop-130) current=sec.id;});
+  document.querySelectorAll('.toc a').forEach(a=>a.classList.toggle('active',a.getAttribute('href')==='#'+current));
+});
+document.querySelectorAll('.accordion .acc-head').forEach(h=>h.onclick=()=>h.parentElement.classList.toggle('open'));
+
+const flashCards=[
+  {q:'APPSC Group-II Geography ఎన్ని marks?',a:'Screening Testలో Geography 30 marks.'},
+  {q:'AP విస్తీర్ణం ఎంత?',a:'1,62,970 sq.km.'},
+  {q:'APలో districts ఎన్ని?',a:'26 districts.'},
+  {q:'AP coastline పొడవు?',a:'974 km.'},
+  {q:'AP ప్రధాన physiographic divisions?',a:'Coastal plains, Eastern Ghats, Rayalaseema plateau.'},
+  {q:'APలో ప్రధాన freshwater lake?',a:'Kolleru Lake.'},
+  {q:'APలో brackish lagoon?',a:'Pulicat Lake.'},
+  {q:'Scarce rainfall zone examples?',a:'Kurnool and Anantapuramu old districts.'},
+  {q:'APలో Tiger Reserve?',a:'Nagarjunasagar-Srisailam Tiger Reserve.'},
+  {q:'Seshachalam ఎందుకు famous?',a:'Biosphere Reserve, Red Sanders, biodiversity.'},
+  {q:'Godavari delta ఏ activityకి famous?',a:'Paddy, aquaculture, coconut, mangroves.'},
+  {q:'Rayalaseema dryland crop example?',a:'Groundnut, millets, horticulture crops.'}
+];
+let fIndex=0, flipped=false;
+function showCard(){ const c=flashCards[fIndex]; document.getElementById('flash').innerHTML=flipped?('✅ '+c.a):('❓ '+c.q); }
+function flipCard(){flipped=!flipped;showCard()}
+function nextCard(){fIndex=(fIndex+1)%flashCards.length;flipped=false;showCard()} showCard();
+
+const quiz=[
+ {q:'APPSC Group-II Screening Geographyలో ప్రధానంగా ఎన్ని marks?',o:['15','30','50','75'],a:1,e:'Official syllabus ప్రకారం Geography 30M.'},
+ {q:'AP విస్తీర్ణం ఎంత?',o:['1,20,000 sq.km','1,62,970 sq.km','2,40,000 sq.km','97,400 sq.km'],a:1,e:'AP Socio Economic Survey 2024-25 ప్రకారం 1,62,970 sq.km.'},
+ {q:'AP coastline పొడవు?',o:['450 km','751 km','974 km','1200 km'],a:2,e:'Survey ప్రకారం 974 km.'},
+ {q:'APలో ప్రధాన తీర మైదానాలు ఏ సముద్రానికి ఆనుకుని ఉంటాయి?',o:['Arabian Sea','Bay of Bengal','Indian Ocean only','Caspian Sea'],a:1,e:'AP east coast Bay of Bengal వెంట ఉంటుంది.'},
+ {q:'Godavari-Krishna deltas మధ్య ఉన్న lake ఏది?',o:['Pulicat','Chilika','Kolleru','Sambhar'],a:2,e:'Kolleru is a freshwater lake between Godavari and Krishna deltas.'},
+ {q:'Pulicat Lake ఏ రకమైన water body?',o:['Freshwater lake','Brackish lagoon','Glacier lake','Volcanic lake'],a:1,e:'Pulicat is a brackish/salt-water lagoon.'},
+ {q:'Rayalaseema ప్రాంతంలో ప్రధాన సమస్య ఏది?',o:['Glaciers','Drought/low rainfall','Permanent snow','Tsunami every year'],a:1,e:'Rayalaseema scarce rainfall zone and drought-prone plateau.'},
+ {q:'APలో Red Sanders ముఖ్యంగా ఏ hillsతో సంబంధం?',o:['Seshachalam','Aravalli','Satpura','Himalaya'],a:0,e:'Red Sanders Seshachalam hillsలో famous.'},
+ {q:'APలో one Tiger Reserve ఏది?',o:['Kaziranga','Nagarjunasagar-Srisailam','Gir','Sundarbans'],a:1,e:'Nagarjunasagar-Srisailam Tiger Reserve.'},
+ {q:'Coringa Wildlife Sanctuary దేనికి famous?',o:['Mangroves','Desert dunes','Snow leopard','Coral reefs only'],a:0,e:'Godavari estuarine mangroves.'},
+ {q:'2024 SW monsoonలో AP actual rainfall ఎంత?',o:['681.6 mm','278.7 mm','1200 mm','100 mm'],a:0,e:'SW monsoon 2024 actual rainfall 681.6 mm.'},
+ {q:'2024 North-East monsoon actual rainfall?',o:['574.7 mm','278.7 mm','681.6 mm','40 mm'],a:1,e:'NE monsoon actual 278.7 mm.'},
+ {q:'AP land useలో net area sown share ఎంత?',o:['5%','30.40%','60%','80%'],a:1,e:'2023-24 land utilisation ప్రకారం 30.40%.'},
+ {q:'AP forests land use share?',o:['22.63%','2%','44%','70%'],a:0,e:'Land utilisation table ప్రకారం forests 22.63%.'},
+ {q:'Alluvial soils ఏ ప్రాంతాల్లో ఎక్కువ?',o:['Deltas and coastal plains','Deserts only','Snow areas','Lava islands'],a:0,e:'Godavari-Krishna-Penna deltasలో alluvial soils.'},
+ {q:'Black soils ఏ cropకు అనుకూలం?',o:['Cotton','Tea only','Apple','Rubber only'],a:0,e:'Black cotton soils water retention వల్ల cottonకు అనుకూలం.'},
+ {q:'APలో Guntur-Palnadu belt ఏ cropకు ప్రసిద్ధి?',o:['Chilli','Apple','Jute','Tea'],a:0,e:'Guntur chilli market/export specialization.'},
+ {q:'Anantapur/Rayalaseema dryland crop?',o:['Groundnut','Jute','Tea','Rubber'],a:0,e:'Groundnut dryland suitability.'},
+ {q:'Somasila project ఏ నదితో సంబంధం?',o:['Penna','Brahmaputra','Narmada','Mahanadi'],a:0,e:'Somasila project Penna river basinతో సంబంధం.'},
+ {q:'Prakasam Barrage ఎక్కడ ఉంది?',o:['Vijayawada/Krishna river','Araku','Tirupati hill','Kolleru lake'],a:0,e:'Vijayawada వద్ద Krishna riverపై Prakasam Barrage.'},
+ {q:'Eastern Ghats స్వభావం?',o:['Continuous high wall','Discontinuous hill ranges','Polar ice sheet','Coral island chain'],a:1,e:'Eastern Ghats discontinuous ranges.'},
+ {q:'APలో major cyclone risk ఏ ప్రాంతానికి?',o:['Coastal belt','Only Himalaya','Only desert','Only islands'],a:0,e:'Bay of Bengal coast cyclone-prone.'},
+ {q:'Disaster management cycleలో Response తర్వాత ఏమి వస్తుంది?',o:['Recovery','Rotation','Revolution','Salinity'],a:0,e:'Response తర్వాత recovery and build back better.'},
+ {q:'Human geographyలో urbanization అంటే?',o:['పట్టణ జనాభా శాతం పెరగడం','సముద్ర అలలు','భూమి అంతర్గతం','రాళ్ల శిలాజాలు'],a:0,e:'Urban population share increase.'},
+ {q:'AP 2011 sex ratio ఎంత?',o:['997','700','1200','382'],a:0,e:'2011 AP sex ratio 997.'},
+ {q:'AP 2011 density ఎంత?',o:['304 persons/sq.km','997 persons/sq.km','974 persons/sq.km','22 persons/sq.km'],a:0,e:'2011 density 304 persons/sq.km.'},
+ {q:'AP official language ప్రధానంగా ఏది?',o:['Telugu','German','French','Russian'],a:0,e:'AP ప్రధాన భాష Telugu.'},
+ {q:'Chenchu tribe ఎక్కువగా ఏ landscapeతో సంబంధం?',o:['Nallamala forest belt','Polar tundra','Coral reefs','Great Indian desert only'],a:0,e:'Chenchus Nallamala forest regionతో historical association.'},
+ {q:'Mangroves ప్రధాన ప్రయోజనం?',o:['Cyclone/storm surge protection','Snow production','Earthquake creation','Ozone depletion'],a:0,e:'Mangroves coastను storm surge/erosion నుంచి రక్షిస్తాయి.'},
+ {q:'APలో port-led development ఏ resourceతో link?',o:['Long coastline','Glaciers','Coal in Himalaya','Desert oasis'],a:0,e:'974 km coastline ports/tradeకి advantage.'}
+];
+let qi=0, score=0, answered=0;
+function renderQuiz(){
+ const q=quiz[qi], box=document.getElementById('quizBox');
+ box.innerHTML='<h3>Q'+(qi+1)+'. '+q.q+'</h3>'+q.o.map((op,i)=>`<button class="option" onclick="answerQuiz(${i}, this)">${String.fromCharCode(65+i)}. ${op}</button>`).join('')+'<p class="small" id="explain"></p>';
+ document.getElementById('scoreText').textContent=`Score: ${score} / ${answered}`;
+}
+function answerQuiz(i,btn){
+ const q=quiz[qi]; if(document.querySelector('.option.correct,.option.wrong')) return;
+ answered++; if(i===q.a){score++;btn.classList.add('correct')} else {btn.classList.add('wrong'); document.querySelectorAll('.option')[q.a].classList.add('correct')}
+ document.getElementById('explain').innerHTML='📌 '+q.e; document.getElementById('scoreText').textContent=`Score: ${score} / ${answered}`;
+}
+function nextQuiz(){qi=(qi+1)%quiz.length; renderQuiz()}
+function resetQuiz(){qi=0;score=0;answered=0;renderQuiz()} renderQuiz();
+</script>
+</body>
+</html>
